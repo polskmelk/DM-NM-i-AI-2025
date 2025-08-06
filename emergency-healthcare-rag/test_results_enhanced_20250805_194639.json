@@ -1,0 +1,399 @@
+{
+  "examples_tested": 20,
+  "truth_correct": 13,
+  "topic_correct": 11,
+  "both_correct": 8,
+  "times": [
+    1.2619104385375977,
+    1.005974292755127,
+    1.0117683410644531,
+    1.0204265117645264,
+    1.038386344909668,
+    1.0493826866149902,
+    0.9907052516937256,
+    1.029785394668579,
+    0.9497852325439453,
+    0.9056880474090576,
+    0.9139318466186523,
+    0.8785991668701172,
+    0.8555288314819336,
+    0.9293756484985352,
+    0.9310812950134277,
+    0.8978633880615234,
+    0.9484632015228271,
+    0.9930729866027832,
+    0.9662177562713623,
+    0.9440226554870605
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 9,
+      "statement": "N-acetylcysteine (NAC) treatment for acetaminophen toxicity should be discontinued after exactly 20 hours of intravenous administration, as longer treatment provides no additional benefit and may cause adverse effects.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.2619104385375977
+    },
+    {
+      "statement_id": 30,
+      "statement": "In familial chylomicronemia syndrome (type 1 hyperchylomicronemia), patients present with triglyceride levels exceeding 1000 mg/dL and milky-appearing plasma due to either lipoprotein lipase deficiency or apolipoprotein C2 deficiency.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 101
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 34
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.005974292755127
+    },
+    {
+      "statement_id": 180,
+      "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, and its mechanism includes inhibition of carbonic anhydrase II to disrupt the acidic environment necessary for osteoclast bone resorption activity.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 104
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0117683410644531
+    },
+    {
+      "statement_id": 23,
+      "statement": "Patients with acute myocardial infarction show a biphasic BNP response, with smaller infarcts peaking at 20 hours and larger infarcts showing an additional peak at 10 days post-admission.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 86
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 7
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0204265117645264
+    },
+    {
+      "statement_id": 151,
+      "statement": "Non-dihydropyridine calcium channel blockers should be the preferred first-line therapy for patients with stable angina who also have left ventricular dysfunction and reduced ejection fraction.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 80
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.038386344909668
+    },
+    {
+      "statement_id": 59,
+      "statement": "The bimodal age distribution pattern for traumatic cervical spine fractures shows peak incidence rates occurring between ages 15-54 years and again between ages 55-70 years.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 26
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 26
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0493826866149902
+    },
+    {
+      "statement_id": 32,
+      "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscure cardiac structures beneath and can be used to diagnose pneumomediastinum in emergent situations when chest radiography is unavailable.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9907052516937256
+    },
+    {
+      "statement_id": 162,
+      "statement": "The recommended chest tube size for hemothorax evacuation has standardized to 36-40 French tubes, as smaller tubes have been shown to have significantly inferior outcomes in level I trauma centers.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.029785394668579
+    },
+    {
+      "statement_id": 58,
+      "statement": "Anoxic brain injury becomes a significant complication in pulseless ventricular tachycardia when the arrhythmia persists for greater than 3 minutes, contributing to the post-cardiac arrest syndrome along with myocardial dysfunction and systemic ischemia-reperfusion response.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 82
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 82
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9497852325439453
+    },
+    {
+      "statement_id": 138,
+      "statement": "Female patients, diabetics, and elderly individuals with acute coronary syndrome typically present with classic substernal chest pain radiating to the jaw and left arm, making diagnosis more straightforward in these populations.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9056880474090576
+    },
+    {
+      "statement_id": 6,
+      "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at systolic BP below 180 mmHg and diastolic BP below 105 mmHg for the first 24 hours after treatment.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9139318466186523
+    },
+    {
+      "statement_id": 168,
+      "statement": "Pulsus paradoxus in cardiac tamponade occurs when systolic blood pressure decreases by more than 20 mm Hg during inspiration due to interventricular septal bowing toward the right ventricle.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 23
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 24
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8785991668701172
+    },
+    {
+      "statement_id": 64,
+      "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majority of patients with this finding die within 24 months if hypertension remains untreated.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 5
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8555288314819336
+    },
+    {
+      "statement_id": 158,
+      "statement": "In adult diabetic ketoacidosis, the ketone body ratio of 3-beta-hydroxybutyrate to acetoacetate rises from normal levels of 1:1 to as high as 10:1, and the nitroprusside test used for ketone detection only measures acetoacetate and acetone, potentially leading to false-negative results in early DKA.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 30
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 30
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9293756484985352
+    },
+    {
+      "statement_id": 8,
+      "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contain higher concentrations of hemoglobin compared to fully mature red blood cells, leading to an overall increase in mean cellular hemoglobin density.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 96
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 12
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9310812950134277
+    },
+    {
+      "statement_id": 37,
+      "statement": "Tibetan populations demonstrate lower prevalence of high altitude pulmonary hypertension compared to South American Andean populations due to increased nitric oxide concentrations in their pulmonary endothelium.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 65
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 65
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8978633880615234
+    },
+    {
+      "statement_id": 121,
+      "statement": "Mild traumatic brain injury is defined by loss of consciousness lasting less than 15 minutes, post-traumatic amnesia lasting less than 12 hours, and Glasgow Coma Scale scores of 13-15.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 79
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 79
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9484632015228271
+    },
+    {
+      "statement_id": 54,
+      "statement": "In pediatric patients with suspected necrotizing enterocolitis, persistent hyponatremia, hyperglycemia, and metabolic acidosis are indicators of necrotic bowel and sepsis that can be monitored through serial serum lactate levels.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 1
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 31
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9930729866027832
+    },
+    {
+      "statement_id": 66,
+      "statement": "Rokitansky-Aschoff sinuses are pathognomonic findings specific to acalculous cholecystitis and represent bacterial invasion sites that distinguish it histologically from calculous cholecystitis.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9662177562713623
+    },
+    {
+      "statement_id": 148,
+      "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a collection with less than 15 mg/kg for women or 20 mg/kg for men suggests under-collection of the 24-hour urine sample.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9440226554870605
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 65.0,
+    "topic_accuracy": 55.00000000000001,
+    "both_accuracy": 40.0,
+    "avg_time": 0.9760984659194947,
+    "max_time": 1.2619104385375977,
+    "total_time": 19.521969318389893,
+    "speed_pass": true
+  }
+}

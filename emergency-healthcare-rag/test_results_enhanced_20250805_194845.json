@@ -1,0 +1,399 @@
+{
+  "examples_tested": 20,
+  "truth_correct": 12,
+  "topic_correct": 11,
+  "both_correct": 8,
+  "times": [
+    1.2621409893035889,
+    0.978691577911377,
+    1.0118813514709473,
+    1.0522656440734863,
+    1.0456414222717285,
+    0.9970338344573975,
+    1.0487463474273682,
+    0.9473686218261719,
+    1.0300207138061523,
+    0.9771485328674316,
+    0.9081552028656006,
+    0.8969988822937012,
+    0.8783724308013916,
+    0.877748966217041,
+    0.8201210498809814,
+    0.9387314319610596,
+    0.917851448059082,
+    0.9145338535308838,
+    0.900937557220459,
+    0.9818193912506104
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 38,
+      "statement": "Pure-tone audiometry findings in acute acoustic trauma consistently show high-frequency hearing loss with a characteristic notch between 2 and 6 kHz and recovery at 8 kHz, distinguishing it from presbycusis which shows greater loss at 8 kHz than at 3, 4, or 6 kHz.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 16
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 56
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.2621409893035889
+    },
+    {
+      "statement_id": 81,
+      "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of breast cancer, BRCA gene carriers, and those with a history of chest radiation exposure.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 103
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 47
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.978691577911377
+    },
+    {
+      "statement_id": 10,
+      "statement": "Cancer patients with pulmonary embolism have the highest VTE recurrence risk with pancreatic cancer, hematological malignancies, lung cancer, gastric cancer, and brain cancer carrying the greatest thrombotic risk, necessitating extended anticoagulation with LMWH or direct oral anticoagulants preferred over vitamin K antagonists.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 63
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 63
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0118813514709473
+    },
+    {
+      "statement_id": 66,
+      "statement": "Rokitansky-Aschoff sinuses are pathognomonic findings specific to acalculous cholecystitis and represent bacterial invasion sites that distinguish it histologically from calculous cholecystitis.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0522656440734863
+    },
+    {
+      "statement_id": 128,
+      "statement": "In the parasternal long axis view, a dilated aortic outflow tract greater than 3 cm measured from leading edge to leading edge, especially with pericardial effusion, may indicate Stanford type A aortic dissection in the appropriate clinical context.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 112
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 10
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0456414222717285
+    },
+    {
+      "statement_id": 63,
+      "statement": "Maternal vitamin C supplementation at 500 mg daily during pregnancy can reduce wheezing incidence in offspring from 47% to 28% when mothers are exposed to tobacco smoke, while omega-3 polyunsaturated fatty acids in maternal diet reduce persistent wheeze development to 17% compared to 24% with omega-6 fatty acids.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 21
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 14
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9970338344573975
+    },
+    {
+      "statement_id": 44,
+      "statement": "Beta-blockers, statins, and ACE inhibitors should be initiated immediately in all acute coronary syndrome cases, with no exceptions for contraindications during the acute phase to maximize cardiovascular protection.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0487463474273682
+    },
+    {
+      "statement_id": 180,
+      "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, and its mechanism includes inhibition of carbonic anhydrase II to disrupt the acidic environment necessary for osteoclast bone resorption activity.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 104
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9473686218261719
+    },
+    {
+      "statement_id": 51,
+      "statement": "Class 0 placental abruption is diagnosed retrospectively after delivery when a blood clot is discovered on the maternal side of the delivered placenta in an otherwise asymptomatic patient.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 58
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 58
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0300207138061523
+    },
+    {
+      "statement_id": 6,
+      "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at systolic BP below 180 mmHg and diastolic BP below 105 mmHg for the first 24 hours after treatment.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9771485328674316
+    },
+    {
+      "statement_id": 194,
+      "statement": "Digital subtraction angiography technique acquires images at a rate of 5 to 7 frames per second to optimize visualization of vascular stenosis and flow dynamics.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 84
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 84
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9081552028656006
+    },
+    {
+      "statement_id": 185,
+      "statement": "Retroperitoneal bleeding after cardiac catheterization has an incidence of less than 0.2% and most commonly occurs when arterial puncture is performed below the inguinal ligament in the superficial femoral artery territory.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 92
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 92
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8969988822937012
+    },
+    {
+      "statement_id": 5,
+      "statement": "Right-sided heart catheterization diagnostic criteria for pulmonary hypertension at high altitude requires a mean pulmonary artery pressure greater than 25 mmHg or systolic PAP greater than 40 mmHg.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 65
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 65
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8783724308013916
+    },
+    {
+      "statement_id": 145,
+      "statement": "Cervical spine fractures occur in 2.6% to 4.7% of patients older than 65 years, with at least 50% of these injuries resulting from low-energy mechanisms such as ground-level falls.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 26
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 26
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.877748966217041
+    },
+    {
+      "statement_id": 193,
+      "statement": "In inferior wall myocardial infarction, the mortality rate is less than 10%, but when complicated by right ventricular involvement, mortality increases to more than 25%.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 7
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8201210498809814
+    },
+    {
+      "statement_id": 50,
+      "statement": "Recent multicenter trials involving molecular adsorbent recirculating systems and porcine hepatocyte-based HepaAssist devices have demonstrated significant survival benefits in acute liver failure patients.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 50
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 6
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9387314319610596
+    },
+    {
+      "statement_id": 124,
+      "statement": "Pulsus paradoxus in cardiac tamponade occurs when the interventricular septum bows toward the right ventricle during inspiration due to increased venous return, leading to decreased right ventricular preload and stroke volume.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 24
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 24
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.917851448059082
+    },
+    {
+      "statement_id": 192,
+      "statement": "When interpreting ABG results using the Romanski method, a pH of 7.37 should be categorized as alkalemia because it falls within the normal range of 7.35-7.45.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 85
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 85
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9145338535308838
+    },
+    {
+      "statement_id": 1,
+      "statement": "Neonatal testicular torsion typically occurs as extravaginal torsion because the tunica vaginalis has not adhered to the gubernaculum, allowing both the tunica vaginalis and spermatic cord to twist together.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 78
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 78
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.900937557220459
+    },
+    {
+      "statement_id": 167,
+      "statement": "Ischemic colitis following abdominal aortic aneurysm repair occurs due to interrupted perfusion of the inferior mesenteric artery or hypogastric artery, with an incidence of less than 1% in endovascular repair, and requires treatment with bowel rest, hydration, antibiotics, and colectomy in cases of full-thickness necrosis.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 70
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 17
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9818193912506104
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 60.0,
+    "topic_accuracy": 55.00000000000001,
+    "both_accuracy": 40.0,
+    "avg_time": 0.969310462474823,
+    "max_time": 1.2621409893035889,
+    "total_time": 19.38620924949646,
+    "speed_pass": true
+  }
+}

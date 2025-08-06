@@ -1,0 +1,304 @@
+{
+  "examples_tested": 15,
+  "truth_correct": 5,
+  "topic_correct": 6,
+  "both_correct": 2,
+  "times": [
+    4.576814889907837,
+    0.8457961082458496,
+    0.7883567810058594,
+    0.8642058372497559,
+    0.7847921848297119,
+    0.8587899208068848,
+    0.8333795070648193,
+    0.7533652782440186,
+    0.8756005764007568,
+    0.8308792114257812,
+    0.8305842876434326,
+    0.853971004486084,
+    0.8507614135742188,
+    0.8331234455108643,
+    0.8585517406463623
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 6,
+      "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at systolic BP below 180 mmHg and diastolic BP below 105 mmHg for the first 24 hours after treatment.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 4.576814889907837
+    },
+    {
+      "statement_id": 121,
+      "statement": "Mild traumatic brain injury is defined by loss of consciousness lasting less than 15 minutes, post-traumatic amnesia lasting less than 12 hours, and Glasgow Coma Scale scores of 13-15.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 79
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 79
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8457961082458496
+    },
+    {
+      "statement_id": 151,
+      "statement": "Non-dihydropyridine calcium channel blockers should be the preferred first-line therapy for patients with stable angina who also have left ventricular dysfunction and reduced ejection fraction.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 80
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.7883567810058594
+    },
+    {
+      "statement_id": 31,
+      "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis diagnosis: pericardial chest pain, pericardial rubs, new widespread ST elevation or PR depression on ECG, and new or worsening pericardial effusion.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 57
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 57
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8642058372497559
+    },
+    {
+      "statement_id": 64,
+      "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majority of patients with this finding die within 24 months if hypertension remains untreated.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 38
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.7847921848297119
+    },
+    {
+      "statement_id": 54,
+      "statement": "In pediatric patients with suspected necrotizing enterocolitis, persistent hyponatremia, hyperglycemia, and metabolic acidosis are indicators of necrotic bowel and sepsis that can be monitored through serial serum lactate levels.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 1
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 17
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8587899208068848
+    },
+    {
+      "statement_id": 58,
+      "statement": "Anoxic brain injury becomes a significant complication in pulseless ventricular tachycardia when the arrhythmia persists for greater than 3 minutes, contributing to the post-cardiac arrest syndrome along with myocardial dysfunction and systemic ischemia-reperfusion response.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 82
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 12
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8333795070648193
+    },
+    {
+      "statement_id": 23,
+      "statement": "Patients with acute myocardial infarction show a biphasic BNP response, with smaller infarcts peaking at 20 hours and larger infarcts showing an additional peak at 10 days post-admission.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 86
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.7533652782440186
+    },
+    {
+      "statement_id": 9,
+      "statement": "N-acetylcysteine (NAC) treatment for acetaminophen toxicity should be discontinued after exactly 20 hours of intravenous administration, as longer treatment provides no additional benefit and may cause adverse effects.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.8756005764007568
+    },
+    {
+      "statement_id": 183,
+      "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads to decreased production of protective prostaglandins and subsequent mucosal damage in the gastroduodenal tract.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 56
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 57
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8308792114257812
+    },
+    {
+      "statement_id": 25,
+      "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic disposition and are associated with worse left ventricular ejection fraction, while complete alcohol abstinence consistently reverses all cardiac structural changes regardless of disease duration.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8305842876434326
+    },
+    {
+      "statement_id": 162,
+      "statement": "The recommended chest tube size for hemothorax evacuation has standardized to 36-40 French tubes, as smaller tubes have been shown to have significantly inferior outcomes in level I trauma centers.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.853971004486084
+    },
+    {
+      "statement_id": 180,
+      "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, and its mechanism includes inhibition of carbonic anhydrase II to disrupt the acidic environment necessary for osteoclast bone resorption activity.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 104
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 22
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8507614135742188
+    },
+    {
+      "statement_id": 32,
+      "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscure cardiac structures beneath and can be used to diagnose pneumomediastinum in emergent situations when chest radiography is unavailable.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 60
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8331234455108643
+    },
+    {
+      "statement_id": 148,
+      "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a collection with less than 15 mg/kg for women or 20 mg/kg for men suggests under-collection of the 24-hour urine sample.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 113
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8585517406463623
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 33.33333333333333,
+    "topic_accuracy": 40.0,
+    "both_accuracy": 13.333333333333334,
+    "avg_time": 1.0825981458028158,
+    "max_time": 4.576814889907837,
+    "total_time": 16.238972187042236,
+    "speed_pass": true
+  }
+}

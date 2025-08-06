@@ -1,0 +1,209 @@
+{
+  "examples_tested": 10,
+  "truth_correct": 7,
+  "topic_correct": 3,
+  "both_correct": 3,
+  "times": [
+    4.638206720352173,
+    0.7970566749572754,
+    0.826514482498169,
+    0.803973913192749,
+    0.8533563613891602,
+    0.8461644649505615,
+    0.8334090709686279,
+    0.8418989181518555,
+    0.7632381916046143,
+    0.7949144840240479
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 9,
+      "statement": "N-acetylcysteine (NAC) treatment for acetaminophen toxicity should be discontinued after exactly 20 hours of intravenous administration, as longer treatment provides no additional benefit and may cause adverse effects.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 4.638206720352173
+    },
+    {
+      "statement_id": 21,
+      "statement": "The prevalence of chronic stable angina in men aged 65 to 84 years is approximately 14 to 15%, while in women of the same age group it ranges from 10 to 12%.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 80
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.7970566749572754
+    },
+    {
+      "statement_id": 187,
+      "statement": "Hyperbaric oxygen therapy for acute acoustic trauma typically involves 120-minute treatments at pressures ranging from 200 to 280 kPa daily for 10 days and can serve as salvage therapy when combined with corticosteroids within 1 month of onset.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 55
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 56
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.826514482498169
+    },
+    {
+      "statement_id": 97,
+      "statement": "The NEXUS decision rule criteria include absence of focal neurologic deficit, absence of intoxication, absence of midline neck tenderness, absence of distracting injury, and normal alertness in the patient.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 26
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 63
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.803973913192749
+    },
+    {
+      "statement_id": 63,
+      "statement": "Maternal vitamin C supplementation at 500 mg daily during pregnancy can reduce wheezing incidence in offspring from 47% to 28% when mothers are exposed to tobacco smoke, while omega-3 polyunsaturated fatty acids in maternal diet reduce persistent wheeze development to 17% compared to 24% with omega-6 fatty acids.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 21
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 22
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8533563613891602
+    },
+    {
+      "statement_id": 11,
+      "statement": "Drug interference causes up to 20% of false-positive results in pheochromocytoma testing, with tricyclic antidepressants and the alpha-blocker phenoxybenzamine accounting for up to 45% of these interference cases.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 13
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8461644649505615
+    },
+    {
+      "statement_id": 25,
+      "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic disposition and are associated with worse left ventricular ejection fraction, while complete alcohol abstinence consistently reverses all cardiac structural changes regardless of disease duration.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8334090709686279
+    },
+    {
+      "statement_id": 150,
+      "statement": "During apnea in sedated patients, pulse oximetry provides earlier detection of respiratory compromise than capnography because oxygen saturation changes occur within 1-2 minutes while CO2 waveforms remain stable for 4-5 minutes.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 105
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8418989181518555
+    },
+    {
+      "statement_id": 78,
+      "statement": "Premenopausal women have higher rates of high altitude pulmonary hypertension compared to men living at the same elevations due to decreased ventilatory drive associated with female sex hormones.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 65
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 65
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.7632381916046143
+    },
+    {
+      "statement_id": 107,
+      "statement": "The bacterial meningitis score demonstrates a sensitivity of 99-100% and specificity of 52-62% for distinguishing bacterial from aseptic meningitis, making it superior to procalcitonin and CSF lactate levels as a diagnostic tool.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.7949144840240479
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 70.0,
+    "topic_accuracy": 30.0,
+    "both_accuracy": 30.0,
+    "avg_time": 1.1998733282089233,
+    "max_time": 4.638206720352173,
+    "total_time": 11.998733282089233,
+    "speed_pass": true
+  }
+}

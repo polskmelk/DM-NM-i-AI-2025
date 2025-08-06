@@ -1,0 +1,589 @@
+{
+  "examples_tested": 30,
+  "truth_correct": 19,
+  "topic_correct": 10,
+  "both_correct": 6,
+  "times": [
+    1.3207507133483887,
+    1.0129151344299316,
+    1.0619797706604004,
+    1.0548059940338135,
+    1.0008785724639893,
+    1.0557377338409424,
+    0.9787240028381348,
+    0.9261667728424072,
+    1.0415146350860596,
+    0.9479196071624756,
+    0.9260153770446777,
+    0.9302887916564941,
+    0.871997594833374,
+    0.9365496635437012,
+    0.8792285919189453,
+    0.9845890998840332,
+    0.9342448711395264,
+    0.9085333347320557,
+    0.884096622467041,
+    0.9611396789550781,
+    0.9810502529144287,
+    0.9089701175689697,
+    0.8954379558563232,
+    0.9611799716949463,
+    0.8928210735321045,
+    0.9648988246917725,
+    0.909806489944458,
+    0.9860837459564209,
+    0.9674587249755859,
+    0.908294677734375
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 128,
+      "statement": "In the parasternal long axis view, a dilated aortic outflow tract greater than 3 cm measured from leading edge to leading edge, especially with pericardial effusion, may indicate Stanford type A aortic dissection in the appropriate clinical context.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 112
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 10
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.3207507133483887
+    },
+    {
+      "statement_id": 86,
+      "statement": "Circulating haptoglobin becomes saturated at serum myoglobin levels higher than 5.0 to 15.0 mg/dL, after which excess free myoglobin is filtered by the glomerulus and can lead to acute kidney injury.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 68
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 5
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0129151344299316
+    },
+    {
+      "statement_id": 33,
+      "statement": "Complicated perforated appendicitis demonstrates significantly higher bacterial phyla loads compared to uncomplicated appendicitis, with bacterial overgrowth initially dominated by anaerobic organisms that later transition to mixed aerobic-anaerobic flora as the disease progresses.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 2
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 2
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 1.0619797706604004
+    },
+    {
+      "statement_id": 106,
+      "statement": "Current guidelines recommend elective repair of abdominal aortic aneurysms when they reach 5.5 cm in men and 5.0 cm in women, or when rapid enlargement exceeds 0.5 cm over 6 months, with endovascular repair being preferred when anatomically suitable due to lower perioperative morbidity.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 70
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 10
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0548059940338135
+    },
+    {
+      "statement_id": 94,
+      "statement": "Patients with sickle cell anemia, thalassemia, and those receiving blood transfusions require HbA1c testing every 2 months instead of the standard 3-month interval due to altered red blood cell turnover affecting test reliability.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 99
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0008785724639893
+    },
+    {
+      "statement_id": 176,
+      "statement": "Balamuthia mandrillaris infections consistently present with initial neurological symptoms followed by characteristic skin lesions on the central face or knee area within the first week of infection.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 35
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 1
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0557377338409424
+    },
+    {
+      "statement_id": 79,
+      "statement": "Age-adjusted D-dimer cut-offs for patients older than 50 years use the formula of age in years multiplied by 10 ng/mL, such that a 75-year-old patient would have an age-adjusted D-dimer threshold of 750 ng/mL instead of the standard 500 ng/mL.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 63
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 33
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9787240028381348
+    },
+    {
+      "statement_id": 193,
+      "statement": "In inferior wall myocardial infarction, the mortality rate is less than 10%, but when complicated by right ventricular involvement, mortality increases to more than 25%.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 7
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9261667728424072
+    },
+    {
+      "statement_id": 46,
+      "statement": "During alcohol septal ablation procedures, successful septal reduction is defined as greater than 50% reduction in left ventricular outflow tract peak gradient, and the procedure requires complete occlusion of the first septal perforator with injection of 1-2 cc of absolute alcohol while maintaining balloon inflation for exactly 10 minutes after the final alcohol infusion.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 12
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0415146350860596
+    },
+    {
+      "statement_id": 32,
+      "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscure cardiac structures beneath and can be used to diagnose pneumomediastinum in emergent situations when chest radiography is unavailable.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9479196071624756
+    },
+    {
+      "statement_id": 173,
+      "statement": "Febrile seizures occur exclusively in children with fever above 102\u00b0F (38.9\u00b0C), and prophylactic antipyretic medications like acetaminophen have been proven effective in preventing recurrent febrile seizures in high-risk children.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 71
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 73
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9260153770446777
+    },
+    {
+      "statement_id": 187,
+      "statement": "Hyperbaric oxygen therapy for acute acoustic trauma typically involves 120-minute treatments at pressures ranging from 200 to 280 kPa daily for 10 days and can serve as salvage therapy when combined with corticosteroids within 1 month of onset.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 55
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 55
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9302887916564941
+    },
+    {
+      "statement_id": 116,
+      "statement": "Males between ages 20-24 years represent the demographic most affected by firearm injury, with males accounting for 86% of all firearm-related deaths and the homicide rate being 7-fold higher in Black males compared to other demographics.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 0
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 7
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.871997594833374
+    },
+    {
+      "statement_id": 171,
+      "statement": "Ultrafiltration in acute decompensated heart failure is contraindicated in patients with serum creatinine greater than 2.5 mg/dL and hematocrit over 40%, as these parameters indicate excessive risk for hemodynamic instability.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 38
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 38
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9365496635437012
+    },
+    {
+      "statement_id": 75,
+      "statement": "In ARDS management using the NIH-NHLBI ARDSnet protocol, the target tidal volume should be maintained at 6-10 mL/kg of ideal body weight with a plateau pressure goal of less than 35 cm H2O.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 8
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 8
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8792285919189453
+    },
+    {
+      "statement_id": 167,
+      "statement": "Ischemic colitis following abdominal aortic aneurysm repair occurs due to interrupted perfusion of the inferior mesenteric artery or hypogastric artery, with an incidence of less than 1% in endovascular repair, and requires treatment with bowel rest, hydration, antibiotics, and colectomy in cases of full-thickness necrosis.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 70
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 17
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9845890998840332
+    },
+    {
+      "statement_id": 66,
+      "statement": "Rokitansky-Aschoff sinuses are pathognomonic findings specific to acalculous cholecystitis and represent bacterial invasion sites that distinguish it histologically from calculous cholecystitis.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 3
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9342448711395264
+    },
+    {
+      "statement_id": 38,
+      "statement": "Pure-tone audiometry findings in acute acoustic trauma consistently show high-frequency hearing loss with a characteristic notch between 2 and 6 kHz and recovery at 8 kHz, distinguishing it from presbycusis which shows greater loss at 8 kHz than at 3, 4, or 6 kHz.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 16
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 56
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9085333347320557
+    },
+    {
+      "statement_id": 92,
+      "statement": "The presence of chills and rigors in a febrile patient serves as a clinical indicator that suggests progression from simple fever to bacteremia, even though these signs are not required for the diagnosis.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 87
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 33
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.884096622467041
+    },
+    {
+      "statement_id": 43,
+      "statement": "Postoperative complications of gallbladder empyema surgery include wound infection, bleeding, cystic duct stump leak, common bile duct injury, subhepatic abscess, acute respiratory distress syndrome, and sepsis.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 34
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 8
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9611396789550781
+    },
+    {
+      "statement_id": 57,
+      "statement": "The ACC/AHA staging system classifies Stage B heart failure as patients with structural heart disease and current or previous symptoms of heart failure, while Stage C represents asymptomatic patients with structural heart disease.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 38
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 38
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9810502529144287
+    },
+    {
+      "statement_id": 95,
+      "statement": "The normal CSF opening pressure in lateral decubitus position ranges between 6-20 cm H2O in adults, with obese patients potentially having pressures up to 25 cm H2O, and a pressure greater than 25 cm H2O is diagnostic of idiopathic intracranial hypertension.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 102
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 83
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9089701175689697
+    },
+    {
+      "statement_id": 104,
+      "statement": "The epsilon wave is a characteristic finding in arrhythmogenic right ventricular dysplasia appearing as a small positive deflection at the end of the QRS complex, while the J wave (Osborn wave) appears in hyperthermia as an extra deflection at the QRS-ST segment junction.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 83
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 12
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8954379558563232
+    },
+    {
+      "statement_id": 100,
+      "statement": "Each hemithorax can accommodate up to 40% of a patient's circulating blood volume, and bleeding from intercostal vessels frequently requires invasive management due to the significant hemorrhage potential.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 39
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9611799716949463
+    },
+    {
+      "statement_id": 14,
+      "statement": "The histopathologic findings in mid-ventricular Takotsubo cardiomyopathy consistently show evidence of myocarditis with significant inflammatory cell infiltration and myocyte necrosis.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 77
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8928210735321045
+    },
+    {
+      "statement_id": 20,
+      "statement": "In pediatric populations with ovarian torsion, 50% of premenarchal patients will have normal ovaries without associated masses, and vomiting serves as an independent risk factor for torsion in children and adolescents with lower abdominal pain.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 52
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 1
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9648988246917725
+    },
+    {
+      "statement_id": 125,
+      "statement": "Desflurane is contraindicated in patients with asthma because it increases bronchial smooth muscle tone and airway resistance at higher concentrations, while sevoflurane and isoflurane possess direct bronchodilatory properties making them the preferred volatile anesthetics.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 111
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 14
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.909806489944458
+    },
+    {
+      "statement_id": 178,
+      "statement": "In obstructive sleep apnea diagnosis, the American Academy of Sleep Medicine recommends using the term respiratory event index (REI) to differentiate indices generated by home sleep studies without recorded sleep, as these studies use total recording time rather than total sleep time as the denominator, leading to at least 20% underestimation of the apnea-hypopnea index.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 74
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 74
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9860837459564209
+    },
+    {
+      "statement_id": 50,
+      "statement": "Recent multicenter trials involving molecular adsorbent recirculating systems and porcine hepatocyte-based HepaAssist devices have demonstrated significant survival benefits in acute liver failure patients.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 50
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 6
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9674587249755859
+    },
+    {
+      "statement_id": 34,
+      "statement": "The cross-reactivity of commercial NT-proBNP assays toward non-glycosylated proBNP ranges from 29% to 249%, while glycosylated proBNP shows no cross-reactivity with NT-proBNP assays.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 86
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 86
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.908294677734375
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 63.33333333333333,
+    "topic_accuracy": 33.33333333333333,
+    "both_accuracy": 20.0,
+    "avg_time": 0.9664692799250285,
+    "max_time": 1.3207507133483887,
+    "total_time": 28.994078397750854,
+    "speed_pass": true
+  }
+}

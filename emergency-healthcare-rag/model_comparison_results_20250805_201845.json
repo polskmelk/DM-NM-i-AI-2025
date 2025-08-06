@@ -1,0 +1,360 @@
+{
+  "timestamp": "20250805_201845",
+  "num_examples": 10,
+  "models_tested": [
+    "llama3.2:3b",
+    "llama3.1:8b",
+    "mistral:7b",
+    "qwen2.5:7b",
+    "gemma2:2b"
+  ],
+  "results": {
+    "llama3.2:3b": {
+      "model": "llama3.2:3b",
+      "total_examples": 10,
+      "truth_correct": 5,
+      "topic_correct": 5,
+      "both_correct": 4,
+      "times": [
+        11.69274616241455,
+        1.4468202590942383,
+        0.8260235786437988,
+        0.8750982284545898,
+        0.9095005989074707,
+        0.9024710655212402,
+        0.8860697746276855,
+        0.889418363571167,
+        0.828514814376831,
+        0.9006259441375732
+      ],
+      "errors": [
+        {
+          "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, a",
+          "expected": "truth=1, topic=104",
+          "predicted": "truth=0, topic=53"
+        },
+        {
+          "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at ",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=75"
+        },
+        {
+          "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majo",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=5"
+        },
+        {
+          "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads ",
+          "expected": "truth=0, topic=56",
+          "predicted": "truth=0, topic=38"
+        },
+        {
+          "statement": "Major bleeding complications requiring overnight observation occur in approximately 1 in 50 angiogra",
+          "expected": "truth=0, topic=84",
+          "predicted": "truth=1, topic=38"
+        },
+        {
+          "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis di",
+          "expected": "truth=0, topic=57",
+          "predicted": "truth=1, topic=57"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.5,
+      "both_accuracy": 0.4,
+      "avg_time": 2.0157288789749144,
+      "max_time": 11.69274616241455,
+      "total_time": 20.157288789749146
+    },
+    "llama3.1:8b": {
+      "model": "llama3.1:8b",
+      "total_examples": 10,
+      "truth_correct": 5,
+      "topic_correct": 4,
+      "both_correct": 2,
+      "times": [
+        48.727094650268555,
+        3.7527925968170166,
+        3.446873426437378,
+        3.6101391315460205,
+        3.6937153339385986,
+        3.6544854640960693,
+        3.531625509262085,
+        3.50795578956604,
+        3.4387383460998535,
+        3.5427913665771484
+      ],
+      "errors": [
+        {
+          "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at ",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=1, topic=75"
+        },
+        {
+          "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads ",
+          "expected": "truth=0, topic=56",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "Major bleeding complications requiring overnight observation occur in approximately 1 in 50 angiogra",
+          "expected": "truth=0, topic=84",
+          "predicted": "truth=1, topic=84"
+        },
+        {
+          "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis di",
+          "expected": "truth=0, topic=57",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "Chlamydia pneumoniae seroprevalence reaches 50% of adults by age 20 and exceeds 95% by age 50, with ",
+          "expected": "truth=0, topic=61",
+          "predicted": "truth=1, topic=61"
+        },
+        {
+          "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscur",
+          "expected": "truth=1, topic=60",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic di",
+          "expected": "truth=0, topic=25",
+          "predicted": "truth=1, topic=0"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.4,
+      "both_accuracy": 0.2,
+      "avg_time": 8.090621161460877,
+      "max_time": 48.727094650268555,
+      "total_time": 80.90621161460876
+    },
+    "mistral:7b": {
+      "model": "mistral:7b",
+      "total_examples": 10,
+      "truth_correct": 7,
+      "topic_correct": 5,
+      "both_correct": 4,
+      "times": [
+        22.413687467575073,
+        2.013079881668091,
+        3.5985398292541504,
+        1.9656310081481934,
+        2.0473318099975586,
+        2.028264045715332,
+        2.004132032394409,
+        2.0150604248046875,
+        1.8519108295440674,
+        3.7607858180999756
+      ],
+      "errors": [
+        {
+          "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at ",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=1, topic=75"
+        },
+        {
+          "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majo",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=1, topic=41"
+        },
+        {
+          "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads ",
+          "expected": "truth=0, topic=56",
+          "predicted": "truth=1, topic=34"
+        },
+        {
+          "statement": "Major bleeding complications requiring overnight observation occur in approximately 1 in 50 angiogra",
+          "expected": "truth=0, topic=84",
+          "predicted": "truth=1, topic=37"
+        },
+        {
+          "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis di",
+          "expected": "truth=0, topic=57",
+          "predicted": "truth=1, topic=57"
+        },
+        {
+          "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic di",
+          "expected": "truth=0, topic=25",
+          "predicted": "truth=0, topic=38"
+        }
+      ],
+      "truth_accuracy": 0.7,
+      "topic_accuracy": 0.5,
+      "both_accuracy": 0.4,
+      "avg_time": 4.369842314720154,
+      "max_time": 22.413687467575073,
+      "total_time": 43.69842314720154
+    },
+    "qwen2.5:7b": {
+      "model": "qwen2.5:7b",
+      "total_examples": 10,
+      "truth_correct": 5,
+      "topic_correct": 3,
+      "both_correct": 2,
+      "times": [
+        25.97825026512146,
+        3.6206307411193848,
+        3.388521194458008,
+        3.447096347808838,
+        3.6498849391937256,
+        3.344064712524414,
+        3.3543388843536377,
+        3.3889412879943848,
+        1.4920542240142822,
+        3.39981746673584
+      ],
+      "errors": [
+        {
+          "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, a",
+          "expected": "truth=1, topic=104",
+          "predicted": "truth=0, topic=44"
+        },
+        {
+          "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at ",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=52"
+        },
+        {
+          "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majo",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=40"
+        },
+        {
+          "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads ",
+          "expected": "truth=0, topic=56",
+          "predicted": "truth=0, topic=67"
+        },
+        {
+          "statement": "Major bleeding complications requiring overnight observation occur in approximately 1 in 50 angiogra",
+          "expected": "truth=0, topic=84",
+          "predicted": "truth=1, topic=44"
+        },
+        {
+          "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis di",
+          "expected": "truth=0, topic=57",
+          "predicted": "truth=0, topic=52"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=0, topic=13"
+        },
+        {
+          "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic di",
+          "expected": "truth=0, topic=25",
+          "predicted": "truth=0, topic=52"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.3,
+      "both_accuracy": 0.2,
+      "avg_time": 5.506360006332398,
+      "max_time": 25.97825026512146,
+      "total_time": 55.063600063323975
+    },
+    "gemma2:2b": {
+      "model": "gemma2:2b",
+      "total_examples": 10,
+      "truth_correct": 4,
+      "topic_correct": 1,
+      "both_correct": 0,
+      "times": [
+        15.388392210006714,
+        0.803762674331665,
+        0.7592251300811768,
+        0.7647147178649902,
+        0.7775881290435791,
+        0.7864584922790527,
+        0.7783534526824951,
+        0.7771382331848145,
+        0.7507216930389404,
+        0.792205810546875
+      ],
+      "errors": [
+        {
+          "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, a",
+          "expected": "truth=1, topic=104",
+          "predicted": "truth=1, topic=10"
+        },
+        {
+          "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at ",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=74"
+        },
+        {
+          "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majo",
+          "expected": "truth=1, topic=40",
+          "predicted": "truth=0, topic=38"
+        },
+        {
+          "statement": "NSAID-induced peptic ulcers result from inhibition of cyclooxygenase-2 (COX-2) enzymes, which leads ",
+          "expected": "truth=0, topic=56",
+          "predicted": "truth=0, topic=0"
+        },
+        {
+          "statement": "Major bleeding complications requiring overnight observation occur in approximately 1 in 50 angiogra",
+          "expected": "truth=0, topic=84",
+          "predicted": "truth=0, topic=0"
+        },
+        {
+          "statement": "The 2015 ESC guidelines require all four diagnostic criteria to be present for acute pericarditis di",
+          "expected": "truth=0, topic=57",
+          "predicted": "truth=1, topic=57"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=0, topic=55"
+        },
+        {
+          "statement": "Chlamydia pneumoniae seroprevalence reaches 50% of adults by age 20 and exceeds 95% by age 50, with ",
+          "expected": "truth=0, topic=61",
+          "predicted": "truth=0, topic=67"
+        },
+        {
+          "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscur",
+          "expected": "truth=1, topic=60",
+          "predicted": "truth=0, topic=27"
+        },
+        {
+          "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic di",
+          "expected": "truth=0, topic=25",
+          "predicted": "truth=1, topic=38"
+        }
+      ],
+      "truth_accuracy": 0.4,
+      "topic_accuracy": 0.1,
+      "both_accuracy": 0.0,
+      "avg_time": 2.23785605430603,
+      "max_time": 15.388392210006714,
+      "total_time": 22.378560543060303
+    }
+  },
+  "ranking": [
+    [
+      "llama3.2:3b",
+      0.45968542242050175
+    ],
+    [
+      "mistral:7b",
+      0.4126031537055969
+    ],
+    [
+      "qwen2.5:7b",
+      0.2
+    ],
+    [
+      "llama3.1:8b",
+      0.2
+    ],
+    [
+      "gemma2:2b",
+      0.055242878913879405
+    ]
+  ]
+}

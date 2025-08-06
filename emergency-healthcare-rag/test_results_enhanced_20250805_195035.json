@@ -1,0 +1,779 @@
+{
+  "examples_tested": 40,
+  "truth_correct": 27,
+  "topic_correct": 19,
+  "both_correct": 15,
+  "times": [
+    1.303077220916748,
+    1.0685842037200928,
+    1.0566353797912598,
+    1.0319616794586182,
+    1.0387930870056152,
+    1.063387155532837,
+    0.9823031425476074,
+    0.8786287307739258,
+    0.9373233318328857,
+    0.9696123600006104,
+    0.8892278671264648,
+    0.9852445125579834,
+    0.8774154186248779,
+    0.8750507831573486,
+    0.8468599319458008,
+    0.8712270259857178,
+    0.9175431728363037,
+    0.8615303039550781,
+    0.8582355976104736,
+    0.8359675407409668,
+    0.8497273921966553,
+    0.9189932346343994,
+    0.9302940368652344,
+    0.944049596786499,
+    0.91831374168396,
+    0.8826954364776611,
+    0.9663872718811035,
+    0.8852527141571045,
+    0.9329013824462891,
+    0.9317350387573242,
+    0.8871331214904785,
+    0.9889709949493408,
+    0.8930277824401855,
+    0.8958752155303955,
+    0.9115545749664307,
+    0.8202786445617676,
+    0.9046225547790527,
+    0.8982594013214111,
+    0.8773593902587891,
+    0.9123001098632812
+  ],
+  "detailed_results": [
+    {
+      "statement_id": 7,
+      "statement": "Among emergency department visits related to drug exposure, 51% involve illicit drug use with 25% of these cases including alcohol co-ingestion, while drug-related suicide attempts account for 8% of visits and primarily involve over-the-counter or prescription medications.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 108
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.303077220916748
+    },
+    {
+      "statement_id": 52,
+      "statement": "Wellens syndrome is characterized by symmetrically inverted T waves in anterior precordial leads suggesting severe narrowing of the left anterior descending artery, and can progress to a large anterior STEMI if not recognized and treated promptly.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 83
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 7
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0685842037200928
+    },
+    {
+      "statement_id": 99,
+      "statement": "Acute cholangitis classically presents with Charcot's triad consisting of right upper quadrant pain, fever, and jaundice, occurring when a stone occludes the biliary or hepatic ducts resulting in dilation and bacterial superinfection.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 67
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 1
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.0566353797912598
+    },
+    {
+      "statement_id": 148,
+      "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a collection with less than 15 mg/kg for women or 20 mg/kg for men suggests under-collection of the 24-hour urine sample.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 1.0319616794586182
+    },
+    {
+      "statement_id": 121,
+      "statement": "Mild traumatic brain injury is defined by loss of consciousness lasting less than 15 minutes, post-traumatic amnesia lasting less than 12 hours, and Glasgow Coma Scale scores of 13-15.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 79
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 79
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 1.0387930870056152
+    },
+    {
+      "statement_id": 140,
+      "statement": "The costocervical trunk arises from the second part of the subclavian artery, while the dorsal scapular artery originates from the third part, with the subclavian artery becoming the axillary artery after crossing the first rib.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 84
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 85
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 1.063387155532837
+    },
+    {
+      "statement_id": 127,
+      "statement": "Kernig's and Brudzinski's signs have a sensitivity of approximately 70% and specificity of 95% for detecting meningeal irritation, making them highly reliable physical examination findings for diagnosing meningitis in the emergency department setting.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9823031425476074
+    },
+    {
+      "statement_id": 30,
+      "statement": "In familial chylomicronemia syndrome (type 1 hyperchylomicronemia), patients present with triglyceride levels exceeding 1000 mg/dL and milky-appearing plasma due to either lipoprotein lipase deficiency or apolipoprotein C2 deficiency.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 101
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 34
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8786287307739258
+    },
+    {
+      "statement_id": 118,
+      "statement": "Hematocrit calculation uses the formula Hct = RBC \u00d7 MCV/10 and has normal reference intervals of 45% to 60% in adult men and 40% to 52% in adult women, representing the percentage volume of red blood cells in whole blood.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 96
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 86
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9373233318328857
+    },
+    {
+      "statement_id": 3,
+      "statement": "The ureter receives segmental blood supply from the renal arteries proximally, common iliac and gonadal arteries in the middle segment, and external iliac artery branches distally.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 91
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 85
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9696123600006104
+    },
+    {
+      "statement_id": 42,
+      "statement": "Percutaneous or transhepatic radiologically guided drainage serves as a definitive treatment for gallbladder empyema in elderly patients with significant comorbidities who cannot tolerate surgical intervention.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 34
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 3
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8892278671264648
+    },
+    {
+      "statement_id": 126,
+      "statement": "The World Society of Abdominal Compartment Syndrome defines intra-abdominal hypertension grades as: Grade I (12-15 mmHg), Grade II (16-20 mmHg), Grade III (21-25 mmHg), and Grade IV (>25 mmHg).",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 28
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 28
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9852445125579834
+    },
+    {
+      "statement_id": 23,
+      "statement": "Patients with acute myocardial infarction show a biphasic BNP response, with smaller infarcts peaking at 20 hours and larger infarcts showing an additional peak at 10 days post-admission.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 86
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 7
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8774154186248779
+    },
+    {
+      "statement_id": 64,
+      "statement": "Fibrinoid necrosis in kidney arterioles is a classic feature of malignant hypertension, and the majority of patients with this finding die within 24 months if hypertension remains untreated.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 5
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8750507831573486
+    },
+    {
+      "statement_id": 190,
+      "statement": "The Osborn wave (J wave) appears most commonly in limb leads on electrocardiography, and its amplitude is inversely proportional to the degree of hypothermia severity.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 44
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 44
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.8468599319458008
+    },
+    {
+      "statement_id": 180,
+      "statement": "Calcitonin functions through G protein-coupled receptors utilizing both cAMP and PLC/IP3 pathways, and its mechanism includes inhibition of carbonic anhydrase II to disrupt the acidic environment necessary for osteoclast bone resorption activity.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 104
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 53
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8712270259857178
+    },
+    {
+      "statement_id": 162,
+      "statement": "The recommended chest tube size for hemothorax evacuation has standardized to 36-40 French tubes, as smaller tubes have been shown to have significantly inferior outcomes in level I trauma centers.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 39
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9175431728363037
+    },
+    {
+      "statement_id": 194,
+      "statement": "Digital subtraction angiography technique acquires images at a rate of 5 to 7 frames per second to optimize visualization of vascular stenosis and flow dynamics.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 84
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 84
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8615303039550781
+    },
+    {
+      "statement_id": 59,
+      "statement": "The bimodal age distribution pattern for traumatic cervical spine fractures shows peak incidence rates occurring between ages 15-54 years and again between ages 55-70 years.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 26
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 26
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.8582355976104736
+    },
+    {
+      "statement_id": 93,
+      "statement": "The fractional excretion of sodium and urea can reliably distinguish between prerenal and intrarenal causes of AKI in all clinical scenarios, regardless of concurrent diuretic use or other medications.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 5
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 5
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.8359675407409668
+    },
+    {
+      "statement_id": 32,
+      "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscure cardiac structures beneath and can be used to diagnose pneumomediastinum in emergent situations when chest radiography is unavailable.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 60
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.8497273921966553
+    },
+    {
+      "statement_id": 25,
+      "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic disposition and are associated with worse left ventricular ejection fraction, while complete alcohol abstinence consistently reverses all cardiac structural changes regardless of disease duration.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 25
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9189932346343994
+    },
+    {
+      "statement_id": 107,
+      "statement": "The bacterial meningitis score demonstrates a sensitivity of 99-100% and specificity of 52-62% for distinguishing bacterial from aseptic meningitis, making it superior to procalcitonin and CSF lactate levels as a diagnostic tool.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 48
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9302940368652344
+    },
+    {
+      "statement_id": 54,
+      "statement": "In pediatric patients with suspected necrotizing enterocolitis, persistent hyponatremia, hyperglycemia, and metabolic acidosis are indicators of necrotic bowel and sepsis that can be monitored through serial serum lactate levels.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 1
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 31
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.944049596786499
+    },
+    {
+      "statement_id": 143,
+      "statement": "Heparin can cause a decrease of approximately 20% in cTnI concentration at concentrations of 90 U/mL due to binding interactions that reduce immunoreactivity, while cTnT decreases result from interaction between negatively charged glycosaminoglycan and basic amino acid residues.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 109
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 109
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.91831374168396
+    },
+    {
+      "statement_id": 21,
+      "statement": "The prevalence of chronic stable angina in men aged 65 to 84 years is approximately 14 to 15%, while in women of the same age group it ranges from 10 to 12%.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 80
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 38
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8826954364776611
+    },
+    {
+      "statement_id": 132,
+      "statement": "In bacterial meningitis, delays in antibiotic administration of 3 to 6 hours are associated with increased mortality, and dexamethasone administered at the time of antibiotic therapy improves survival specifically for Streptococcus pneumoniae infections but not for other bacterial causes.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 48
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 48
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9663872718811035
+    },
+    {
+      "statement_id": 53,
+      "statement": "Atelectasis in mechanically ventilated patients represents an optimal indication for diagnostic bronchoscopy due to high therapeutic success rates in resolving airway obstruction.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 88
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 63
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8852527141571045
+    },
+    {
+      "statement_id": 61,
+      "statement": "Chlamydia pneumoniae seroprevalence reaches 50% of adults by age 20 and exceeds 95% by age 50, with the incubation period typically lasting 2-3 weeks and transmission occurring efficiently through household contact.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 61
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 61
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9329013824462891
+    },
+    {
+      "statement_id": 158,
+      "statement": "In adult diabetic ketoacidosis, the ketone body ratio of 3-beta-hydroxybutyrate to acetoacetate rises from normal levels of 1:1 to as high as 10:1, and the nitroprusside test used for ketone detection only measures acetoacetate and acetone, potentially leading to false-negative results in early DKA.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 30
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 30
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9317350387573242
+    },
+    {
+      "statement_id": 116,
+      "statement": "Males between ages 20-24 years represent the demographic most affected by firearm injury, with males accounting for 86% of all firearm-related deaths and the homicide rate being 7-fold higher in Black males compared to other demographics.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 0
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 7
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8871331214904785
+    },
+    {
+      "statement_id": 58,
+      "statement": "Anoxic brain injury becomes a significant complication in pulseless ventricular tachycardia when the arrhythmia persists for greater than 3 minutes, contributing to the post-cardiac arrest syndrome along with myocardial dysfunction and systemic ischemia-reperfusion response.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 82
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 12
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9889709949493408
+    },
+    {
+      "statement_id": 151,
+      "statement": "Non-dihydropyridine calcium channel blockers should be the preferred first-line therapy for patients with stable angina who also have left ventricular dysfunction and reduced ejection fraction.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 80
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 4
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8930277824401855
+    },
+    {
+      "statement_id": 37,
+      "statement": "Tibetan populations demonstrate lower prevalence of high altitude pulmonary hypertension compared to South American Andean populations due to increased nitric oxide concentrations in their pulmonary endothelium.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 65
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 65
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.8958752155303955
+    },
+    {
+      "statement_id": 36,
+      "statement": "Calcium oxalate precipitation occurs primarily in alkaline urine with pH above 6.5, while uric acid stones form when urine pH is below 5.5, making the ideal 24-hour average urine pH between 5.7-6.3.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 113
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 113
+      },
+      "correct": {
+        "truth": false,
+        "topic": true,
+        "both": false
+      },
+      "time": 0.9115545749664307
+    },
+    {
+      "statement_id": 81,
+      "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of breast cancer, BRCA gene carriers, and those with a history of chest radiation exposure.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 103
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 47
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8202786445617676
+    },
+    {
+      "statement_id": 6,
+      "statement": "In acute ischemic stroke patients eligible for thrombolysis, blood pressure should be maintained at systolic BP below 180 mmHg and diastolic BP below 105 mmHg for the first 24 hours after treatment.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 40
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.9046225547790527
+    },
+    {
+      "statement_id": 55,
+      "statement": "The European Stroke Prevention Study 2 Trial demonstrated that the combination of aspirin 25mg twice daily with extended-release dipyridamole 200mg twice daily achieved an odds ratio of 0.59 for stroke risk reduction compared to placebo.",
+      "expected": {
+        "statement_is_true": 1,
+        "statement_topic": 106
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 75
+      },
+      "correct": {
+        "truth": true,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8982594013214111
+    },
+    {
+      "statement_id": 24,
+      "statement": "Computed tomography pulmonary angiography demonstrates superior accuracy compared to ventilation-perfusion scanning for diagnosing pulmonary embolism, particularly in patients with underlying chronic lung disease.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 27
+      },
+      "predicted": {
+        "statement_is_true": 1,
+        "statement_topic": 63
+      },
+      "correct": {
+        "truth": false,
+        "topic": false,
+        "both": false
+      },
+      "time": 0.8773593902587891
+    },
+    {
+      "statement_id": 175,
+      "statement": "The pathogenetic sequence in interstitial lung disease involves inflammation and fibrosis that affects only the interstitium, sparing the alveoli, alveolar ducts, and bronchioles from morphological changes.",
+      "expected": {
+        "statement_is_true": 0,
+        "statement_topic": 45
+      },
+      "predicted": {
+        "statement_is_true": 0,
+        "statement_topic": 45
+      },
+      "correct": {
+        "truth": true,
+        "topic": true,
+        "both": true
+      },
+      "time": 0.9123001098632812
+    }
+  ],
+  "summary": {
+    "truth_accuracy": 67.5,
+    "topic_accuracy": 47.5,
+    "both_accuracy": 37.5,
+    "avg_time": 0.9324585020542144,
+    "max_time": 1.303077220916748,
+    "total_time": 37.29834008216858,
+    "speed_pass": true
+  }
+}

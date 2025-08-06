@@ -4,7 +4,7 @@
     "truth_correct": true,
     "topic_correct": true,
     "both_correct": true,
-    "time": 0.9968454837799072,
+    "time": 1.27278733253479,
     "statement": "Neonatal testicular torsion typically occurs as extravaginal torsion because the tunica vaginalis has not adhered to the gubernaculum, allowing both the tunica vaginalis and spermatic cord to twist together.",
     "true_answer": {
       "statement_is_true": 1,
@@ -17,17 +17,17 @@
   },
   {
     "statement_id": 5,
-    "truth_correct": false,
+    "truth_correct": true,
     "topic_correct": true,
-    "both_correct": false,
-    "time": 0.6341404914855957,
+    "both_correct": true,
+    "time": 0.7953963279724121,
     "statement": "Right-sided heart catheterization diagnostic criteria for pulmonary hypertension at high altitude requires a mean pulmonary artery pressure greater than 25 mmHg or systolic PAP greater than 40 mmHg.",
     "true_answer": {
       "statement_is_true": 0,
       "statement_topic": 65
     },
     "prediction": {
-      "statement_is_true": 1,
+      "statement_is_true": 0,
       "statement_topic": 65
     }
   },
@@ -36,7 +36,7 @@
     "truth_correct": true,
     "topic_correct": true,
     "both_correct": true,
-    "time": 0.6689989566802979,
+    "time": 0.8005659580230713,
     "statement": "Cancer patients with pulmonary embolism have the highest VTE recurrence risk with pancreatic cancer, hematological malignancies, lung cancer, gastric cancer, and brain cancer carrying the greatest thrombotic risk, necessitating extended anticoagulation with LMWH or direct oral anticoagulants preferred over vitamin K antagonists.",
     "true_answer": {
       "statement_is_true": 1,
@@ -52,7 +52,7 @@
     "truth_correct": true,
     "topic_correct": false,
     "both_correct": false,
-    "time": 0.6362500190734863,
+    "time": 0.8744544982910156,
     "statement": "The annual incidence of peptic ulcer perforation is estimated to be 4 to 14 cases per 100,000 individuals, making it significantly less common than upper gastrointestinal bleeding from peptic ulcers, which occurs at a rate of 19 to 57 cases per 100,000 individuals.",
     "true_answer": {
       "statement_is_true": 1,
@@ -68,7 +68,7 @@
     "truth_correct": true,
     "topic_correct": false,
     "both_correct": false,
-    "time": 0.654973030090332,
+    "time": 0.8447432518005371,
     "statement": "In alcoholic cardiomyopathy, titin truncating variants (TTNtv) genes are prevalent in the genetic disposition and are associated with worse left ventricular ejection fraction, while complete alcohol abstinence consistently reverses all cardiac structural changes regardless of disease duration.",
     "true_answer": {
       "statement_is_true": 0,
@@ -76,23 +76,23 @@
     },
     "prediction": {
       "statement_is_true": 0,
-      "statement_topic": 38
+      "statement_topic": 39
     }
   },
   {
     "statement_id": 50,
-    "truth_correct": false,
+    "truth_correct": true,
     "topic_correct": false,
     "both_correct": false,
-    "time": 0.6211032867431641,
+    "time": 0.8639881610870361,
     "statement": "Recent multicenter trials involving molecular adsorbent recirculating systems and porcine hepatocyte-based HepaAssist devices have demonstrated significant survival benefits in acute liver failure patients.",
     "true_answer": {
       "statement_is_true": 0,
       "statement_topic": 50
     },
     "prediction": {
-      "statement_is_true": 1,
-      "statement_topic": 83
+      "statement_is_true": 0,
+      "statement_topic": 6
     }
   },
   {
@@ -100,7 +100,7 @@
     "truth_correct": false,
     "topic_correct": true,
     "both_correct": false,
-    "time": 0.6073369979858398,
+    "time": 0.7594730854034424,
     "statement": "In ARDS management using the NIH-NHLBI ARDSnet protocol, the target tidal volume should be maintained at 6-10 mL/kg of ideal body weight with a plateau pressure goal of less than 35 cm H2O.",
     "true_answer": {
       "statement_is_true": 0,
@@ -113,17 +113,17 @@
   },
   {
     "statement_id": 100,
-    "truth_correct": true,
+    "truth_correct": false,
     "topic_correct": true,
-    "both_correct": true,
-    "time": 0.6217007637023926,
+    "both_correct": false,
+    "time": 0.8316512107849121,
     "statement": "Each hemithorax can accommodate up to 40% of a patient's circulating blood volume, and bleeding from intercostal vessels frequently requires invasive management due to the significant hemorrhage potential.",
     "true_answer": {
       "statement_is_true": 1,
       "statement_topic": 39
     },
     "prediction": {
-      "statement_is_true": 1,
+      "statement_is_true": 0,
       "statement_topic": 39
     }
   },
@@ -132,7 +132,7 @@
     "truth_correct": true,
     "topic_correct": false,
     "both_correct": false,
-    "time": 0.6456706523895264,
+    "time": 0.8348217010498047,
     "statement": "During apnea in sedated patients, pulse oximetry provides earlier detection of respiratory compromise than capnography because oxygen saturation changes occur within 1-2 minutes while CO2 waveforms remain stable for 4-5 minutes.",
     "true_answer": {
       "statement_is_true": 0,
@@ -140,23 +140,23 @@
     },
     "prediction": {
       "statement_is_true": 0,
-      "statement_topic": 67
+      "statement_topic": 75
     }
   },
   {
     "statement_id": 199,
-    "truth_correct": true,
-    "topic_correct": true,
-    "both_correct": true,
-    "time": 0.6365559101104736,
+    "truth_correct": false,
+    "topic_correct": false,
+    "both_correct": false,
+    "time": 0.838606595993042,
     "statement": "Cardiac syncope carries a one-year mortality rate of 30% and is estimated to be the cause of syncope in 15% of all syncopal events, with ventricular tachycardia alone being responsible for 11% of syncopal episodes.",
     "true_answer": {
       "statement_is_true": 1,
       "statement_topic": 76
     },
     "prediction": {
-      "statement_is_true": 1,
-      "statement_topic": 76
+      "statement_is_true": 0,
+      "statement_topic": 16
     }
   }
 ]

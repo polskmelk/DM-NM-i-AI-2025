@@ -1,0 +1,215 @@
+{
+  "timestamp": "20250805_201421",
+  "num_examples": 5,
+  "models_tested": [
+    "llama3.2:3b",
+    "llama3.1:8b",
+    "mistral:7b",
+    "qwen2.5:7b",
+    "gemma2:2b"
+  ],
+  "results": {
+    "llama3.2:3b": {
+      "model": "llama3.2:3b",
+      "total_examples": 4,
+      "truth_correct": 3,
+      "topic_correct": 2,
+      "both_correct": 2,
+      "times": [
+        5.041627407073975,
+        1.1122920513153076,
+        1.1302013397216797,
+        0.979036808013916
+      ],
+      "errors": [
+        {
+          "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of br",
+          "expected": "truth=0, topic=103",
+          "predicted": "truth=1, topic=47"
+        },
+        {
+          "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contai",
+          "expected": "truth=0, topic=96",
+          "predicted": "truth=0, topic=12"
+        }
+      ],
+      "truth_accuracy": 0.75,
+      "topic_accuracy": 0.5,
+      "both_accuracy": 0.5,
+      "avg_time": 2.0657894015312195,
+      "max_time": 5.041627407073975,
+      "total_time": 8.263157606124878
+    },
+    "llama3.1:8b": {
+      "model": "llama3.1:8b",
+      "total_examples": 4,
+      "truth_correct": 2,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [
+        35.056440353393555,
+        5.886315584182739,
+        3.67587947845459,
+        3.527621269226074
+      ],
+      "errors": [
+        {
+          "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of br",
+          "expected": "truth=0, topic=103",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contai",
+          "expected": "truth=0, topic=96",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscur",
+          "expected": "truth=1, topic=60",
+          "predicted": "truth=1, topic=0"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 12.03656417131424,
+      "max_time": 35.056440353393555,
+      "total_time": 48.14625668525696
+    },
+    "mistral:7b": {
+      "model": "mistral:7b",
+      "total_examples": 4,
+      "truth_correct": 2,
+      "topic_correct": 3,
+      "both_correct": 2,
+      "times": [
+        60.175204038619995,
+        11.343753576278687,
+        1.9709804058074951,
+        1.8338851928710938
+      ],
+      "errors": [
+        {
+          "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of br",
+          "expected": "truth=0, topic=103",
+          "predicted": "truth=1, topic=0"
+        },
+        {
+          "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contai",
+          "expected": "truth=0, topic=96",
+          "predicted": "truth=1, topic=96"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.75,
+      "both_accuracy": 0.5,
+      "avg_time": 18.830955803394318,
+      "max_time": 60.175204038619995,
+      "total_time": 75.32382321357727
+    },
+    "qwen2.5:7b": {
+      "model": "qwen2.5:7b",
+      "total_examples": 4,
+      "truth_correct": 2,
+      "topic_correct": 1,
+      "both_correct": 1,
+      "times": [
+        53.8773877620697,
+        3.2055153846740723,
+        3.541795253753662,
+        1.5021772384643555
+      ],
+      "errors": [
+        {
+          "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of br",
+          "expected": "truth=0, topic=103",
+          "predicted": "truth=1, topic=36"
+        },
+        {
+          "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contai",
+          "expected": "truth=0, topic=96",
+          "predicted": "truth=0, topic=60"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=0, topic=13"
+        }
+      ],
+      "truth_accuracy": 0.5,
+      "topic_accuracy": 0.25,
+      "both_accuracy": 0.25,
+      "avg_time": 15.531718909740448,
+      "max_time": 53.8773877620697,
+      "total_time": 62.12687563896179
+    },
+    "gemma2:2b": {
+      "model": "gemma2:2b",
+      "total_examples": 4,
+      "truth_correct": 1,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [
+        20.38419222831726,
+        0.8280727863311768,
+        0.8059172630310059,
+        0.7688162326812744
+      ],
+      "errors": [
+        {
+          "statement": "Breast cancer screening with MRI is indicated for patients with greater than 15% lifetime risk of br",
+          "expected": "truth=0, topic=103",
+          "predicted": "truth=1, topic=76"
+        },
+        {
+          "statement": "Hypochromic anemia with low MCHC can result from reticulocytosis because mature reticulocytes contai",
+          "expected": "truth=0, topic=96",
+          "predicted": "truth=0, topic=0"
+        },
+        {
+          "statement": "The average daily creatinine excretion is 18-25 mg/kg for males and 15-20 mg/kg for females, and a c",
+          "expected": "truth=1, topic=113",
+          "predicted": "truth=0, topic=55"
+        },
+        {
+          "statement": "The air gap sign on ultrasound examination appears as a broad band of sonographic echoes that obscur",
+          "expected": "truth=1, topic=60",
+          "predicted": "truth=0, topic=65"
+        }
+      ],
+      "truth_accuracy": 0.25,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 5.696749627590179,
+      "max_time": 20.38419222831726,
+      "total_time": 22.786998510360718
+    }
+  },
+  "ranking": [
+    [
+      "llama3.2:3b",
+      0.5586842119693756
+    ],
+    [
+      "mistral:7b",
+      0.5
+    ],
+    [
+      "qwen2.5:7b",
+      0.25
+    ],
+    [
+      "llama3.1:8b",
+      0.0
+    ],
+    [
+      "gemma2:2b",
+      0.0
+    ]
+  ]
+}

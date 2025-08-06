@@ -1,0 +1,110 @@
+{
+  "timestamp": "20250805_200951",
+  "num_examples": 5,
+  "models_tested": [
+    "llama3.2:3b",
+    "llama3.1:8b",
+    "mistral:7b",
+    "qwen2.5:7b",
+    "gemma2:2b"
+  ],
+  "results": {
+    "llama3.2:3b": {
+      "model": "llama3.2:3b",
+      "total_examples": 0,
+      "truth_correct": 0,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [],
+      "errors": [],
+      "truth_accuracy": 0.0,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 0.0,
+      "max_time": 0.0,
+      "total_time": 0.0
+    },
+    "llama3.1:8b": {
+      "model": "llama3.1:8b",
+      "total_examples": 0,
+      "truth_correct": 0,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [],
+      "errors": [],
+      "truth_accuracy": 0.0,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 0.0,
+      "max_time": 0.0,
+      "total_time": 0.0
+    },
+    "mistral:7b": {
+      "model": "mistral:7b",
+      "total_examples": 0,
+      "truth_correct": 0,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [],
+      "errors": [],
+      "truth_accuracy": 0.0,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 0.0,
+      "max_time": 0.0,
+      "total_time": 0.0
+    },
+    "qwen2.5:7b": {
+      "model": "qwen2.5:7b",
+      "total_examples": 0,
+      "truth_correct": 0,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [],
+      "errors": [],
+      "truth_accuracy": 0.0,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 0.0,
+      "max_time": 0.0,
+      "total_time": 0.0
+    },
+    "gemma2:2b": {
+      "model": "gemma2:2b",
+      "total_examples": 0,
+      "truth_correct": 0,
+      "topic_correct": 0,
+      "both_correct": 0,
+      "times": [],
+      "errors": [],
+      "truth_accuracy": 0.0,
+      "topic_accuracy": 0.0,
+      "both_accuracy": 0.0,
+      "avg_time": 0.0,
+      "max_time": 0.0,
+      "total_time": 0.0
+    }
+  },
+  "ranking": [
+    [
+      "qwen2.5:7b",
+      0.1
+    ],
+    [
+      "mistral:7b",
+      0.1
+    ],
+    [
+      "llama3.2:3b",
+      0.1
+    ],
+    [
+      "llama3.1:8b",
+      0.1
+    ],
+    [
+      "gemma2:2b",
+      0.1
+    ]
+  ]
+}
